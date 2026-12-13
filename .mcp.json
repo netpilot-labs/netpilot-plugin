@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "netpilot": {
+      "type": "http",
+      "url": "https://agent.netpilot.io/mcp"
+    }
+  }
+}

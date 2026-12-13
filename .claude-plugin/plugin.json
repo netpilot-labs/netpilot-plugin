@@ -1,0 +1,37 @@
+{
+  "name": "netpilot",
+  "displayName": "NetPilot",
+  "version": "1.0.0",
+  "description": "AI network lab: build and validate real multi-vendor router and switch labs from a prompt, or get a Cisco Packet Tracer file. The NetPilot connector plus the skill that teaches Claude the lab workflows.",
+  "author": {
+    "name": "NetPilot",
+    "url": "https://www.netpilot.io"
+  },
+  "homepage": "https://www.netpilot.io",
+  "repository": "https://github.com/netpilot-labs/netpilot-plugin",
+  "license": "MIT",
+  "keywords": [
+    "network-lab",
+    "ccna-lab",
+    "ccnp-lab",
+    "bgp",
+    "ospf",
+    "vxlan-evpn",
+    "mpls",
+    "containerlab",
+    "packet-tracer",
+    "cisco",
+    "arista",
+    "juniper",
+    "nokia",
+    "sonic",
+    "frr",
+    "pre-change-validation",
+    "migration-lab"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.netpilot.io/docs/agent-route",
+  "supportUrl": "https://www.netpilot.io/support",
+  "privacyPolicyUrl": "https://www.netpilot.io/privacy",
+  "termsOfServiceUrl": "https://www.netpilot.io/terms"
+}
