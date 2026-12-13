@@ -29,7 +29,7 @@
     "pre-change-validation",
     "migration-lab"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.netpilot.io/docs/agent-route",
   "supportUrl": "https://www.netpilot.io/support",
   "privacyPolicyUrl": "https://www.netpilot.io/privacy",
