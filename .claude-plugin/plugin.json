@@ -1,7 +1,7 @@
 {
   "name": "netpilot",
   "displayName": "NetPilot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI network lab: build and validate real multi-vendor router and switch labs from a prompt, or get a Cisco Packet Tracer file. The NetPilot connector plus the skill that teaches Claude the lab workflows.",
   "author": {
     "name": "NetPilot",
